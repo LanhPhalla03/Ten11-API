@@ -1,0 +1,363 @@
+[
+  {
+    "id": "1",
+    "name": "Regular Acid Wash T-Shirts",
+    "price": 14.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225071283/ZANDO290520250200.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Loose Fitted Tank Top",
+    "price": 13.59,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225081385/ZD__1567.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Boxy Shirt With Embroidery",
+    "price": 10.17,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-03/21224121078/ZANDO20MAR20255106-cr-450x672.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Boxy Karo Shirts",
+    "price": 17.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225061301/ZD__0933.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Regular Karo Shirts",
+    "price": 15.81,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/%2021225051254/021-cr-450x672.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Regular Polo Shirts With Zip",
+    "price": 15.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225061338/ZANDO220820259150-cr-450x672.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Textured Polo Shirt With Zip",
+    "price": 17.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051241/ZANDO180820257491-cr-450x672.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Regular Polo Shirts With Zip",
+    "price": 16.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051326/ZANDO270820259787-cr-450x672.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Loose Fitted T-Shirts",
+    "price": 12.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225061285/ZANDO270820259758-cr-450x672.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Loose Fitted T-Shirts",
+    "price": 14.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/22225061450%20REPLACE/ZANDO14.08.20256738-cr-450x672.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Regular Long Sleeves T-Shirts",
+    "price": 12.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225061320/ZANDO200820258542-cr-450x672.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Loose Fitted T-Shirts With Printed",
+    "price": 13.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051323/ZD__9237-cr-450x672.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Regular Fitted Shirts",
+    "price": 13.27,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225031199/ZANDO300720250057-cr-450x672.jpg"
+  },
+  {
+    "id": "14",
+    "name": "Loose Fitted Shirts",
+    "price": 13.01,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225031193/ZANDO020720251565-cr-450x672.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Loose Fitted Shirts",
+    "price": 19.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/21225051327/ZANDO140820256556.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Curve Cropped Jackets",
+    "price": 23.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/21225041257/Untitled%20Session6138.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Beggy Denim Jeans",
+    "price": 14.05,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/11225041067/ZANDO050820252351.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Beggy Denim Jeans",
+    "price": 15.91,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225051275/ZD__9268-cr-450x672.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Beggy Denim Jeans",
+    "price": 23.05,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-09/2112506719/ZD__0694-cr-450x672.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Beggy Denim Jeans",
+    "price": 26.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/2112506750/ZANDO200820258382-cr-450x672.jpg"
+  },
+  {
+    "id": "21",
+    "name": "Regular Acid Wash T-Shirts",
+    "price": 14.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225071283/ZANDO290520250200.jpg"
+  },
+  {
+    "id": "22",
+    "name": "Loose Fitted Tank Top",
+    "price": 13.59,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225081385/ZD__1567.jpg"
+  },
+  {
+    "id": "23",
+    "name": "Boxy Shirt With Embroidery",
+    "price": 10.17,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-03/21224121078/ZANDO20MAR20255106-cr-450x672.jpg"
+  },
+  {
+    "id": "24",
+    "name": "Boxy Karo Shirts",
+    "price": 17.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-09/21225061301/ZD__0933.jpg"
+  },
+  {
+    "id": "25",
+    "name": "Regular Karo Shirts",
+    "price": 15.81,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/%2021225051254/021-cr-450x672.jpg"
+  },
+  {
+    "id": "26",
+    "name": "Regular Polo Shirts With Zip",
+    "price": 15.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225061338/ZANDO220820259150-cr-450x672.jpg"
+  },
+  {
+    "id": "27",
+    "name": "Textured Polo Shirt With Zip",
+    "price": 17.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051241/ZANDO180820257491-cr-450x672.jpg"
+  },
+  {
+    "id": "28",
+    "name": "Regular Polo Shirts With Zip",
+    "price": 16.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051326/ZANDO270820259787-cr-450x672.jpg"
+  },
+  {
+    "id": "29",
+    "name": "Loose Fitted T-Shirts",
+    "price": 12.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225061285/ZANDO270820259758-cr-450x672.jpg"
+  },
+  {
+    "id": "30",
+    "name": "Loose Fitted T-Shirts",
+    "price": 14.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/22225061450%20REPLACE/ZANDO14.08.20256738-cr-450x672.jpg"
+  },
+  {
+    "id": "31",
+    "name": "Regular Long Sleeves T-Shirts",
+    "price": 12.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225061320/ZANDO200820258542-cr-450x672.jpg"
+  },
+  {
+    "id": "32",
+    "name": "Loose Fitted T-Shirts With Printed",
+    "price": 13.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225051323/ZD__9237-cr-450x672.jpg"
+  },
+  {
+    "id": "33",
+    "name": "Regular Fitted Shirts",
+    "price": 13.27,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/21225031199/ZANDO300720250057-cr-450x672.jpg"
+  },
+  {
+    "id": "34",
+    "name": "Loose Fitted Shirts",
+    "price": 13.01,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225031193/ZANDO020720251565-cr-450x672.jpg"
+  },
+  {
+    "id": "35",
+    "name": "Loose Fitted Shirts",
+    "price": 19.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/21225051327/ZANDO140820256556.jpg"
+  },
+  {
+    "id": "36",
+    "name": "Curve Cropped Jackets",
+    "price": 23.95,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/21225041257/Untitled%20Session6138.jpg"
+  },
+  {
+    "id": "37",
+    "name": "Beggy Denim Jeans",
+    "price": 14.05,
+    "image": "https://zandokh.com/image/catalog/products/2025-08/11225041067/ZANDO050820252351.jpg"
+  },
+  {
+    "id": "38",
+    "name": "Beggy Denim Jeans",
+    "price": 15.91,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-07/21225051275/ZD__9268-cr-450x672.jpg"
+  },
+  {
+    "id": "39",
+    "name": "Beggy Denim Jeans",
+    "price": 23.05,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-09/2112506719/ZD__0694-cr-450x672.jpg"
+  },
+  {
+    "id": "40",
+    "name": "Beggy Denim Jeans",
+    "price": 26.95,
+    "image": "https://zandokh.com/image/cache/catalog/products/2025-08/2112506750/ZANDO200820258382-cr-450x672.jpg"
+  },
+  {
+  "id": "41",
+  "name": "Strape Karo Top",
+  "price": 11.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-09/22225051422/ZD__1790-cr-450x672.jpg"
+},
+{
+  "id": "42",
+  "name": "Slitted Tops",
+  "price": 13.59,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-08/22225061620/ZD__9146-cr-450x672.jpg"
+},
+{
+  "id": "43",
+  "name": "Halter Top",
+  "price": 6.17,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225041399/ZANDO210720250220-cr-450x672.jpg"
+},
+{
+  "id": "44",
+  "name": "Cropped Top",
+  "price": 5.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225031237/ZANDO210720250057%201-cr-450x672.jpg"
+},
+{
+  "id": "45",
+  "name": "Tank Top",
+  "price": 6.71,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225031358/ZANDO17.07.20250034-cr-450x672.jpg"
+},
+{
+  "id": "46",
+  "name": "Tube Top",
+  "price": 5.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225051435/012-cr-450x672.jpg"
+},
+{
+  "id": "47",
+  "name": "Cropped Fitted Top",
+  "price": 5.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22224121136/ZANDO190620257786-cr-450x672.jpg"
+},
+{
+  "id": "48",
+  "name": "Mesh Tank Top",
+  "price": 4.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-06/22225031230/Look3p3-cr-450x672.jpg"
+},
+{
+  "id": "49",
+  "name": "Floral Gathering Top",
+  "price": 9.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-05/22225031381/IMG_4754-cr-450x672.jpg"
+},
+{
+  "id": "50",
+  "name": "Cropped Tops",
+  "price": 5.95,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-02/22224111143%20Out-door/DSC01667%20copy-cr-450x672.jpg"
+},
+{
+  "id": "51",
+  "name": "Relaxed Fitted Trouser",
+  "price": 11.95,
+  "image": "https://zandokh.com/image/catalog/products/2025-08/22225041400/ZANDO190820258181.jpg"
+},
+{
+  "id": "52",
+  "name": "Mini Pleats Skirt",
+  "price": 16.95,
+  "image": "https://zandokh.com/image/catalog/products/2025-08/22225051490/ZANDO160820257403.jpg"
+},
+{
+  "id": "53",
+  "name": "Mini Pleats Skirt",
+  "price": 13.27,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225051440/ZANDO210720250047-cr-450x672.jpg"
+},
+{
+  "id": "54",
+  "name": "Mini Pleats Skirts",
+  "price": 16.01,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-06/22225041413/ZANDO2606202511119-cr-450x672.jpg"
+},
+{
+  "id": "55",
+  "name": "Wide Leg Cargo Trouser",
+  "price": 12.95,
+  "image": "https://zandokh.com/image/catalog/products/2025-07/22225031347/ZANDO210720250025%201.jpg"
+},
+{
+  "id": "56",
+  "name": "Cropped Shirts",
+  "price": 10.91,
+  "image": "https://zandokh.com/image/catalog/products/2025-07/22225051537/Untitled%20Session0469.jpg"
+},
+{
+  "id": "57",
+  "name": "Block Cropped Shirts",
+  "price": 16.05,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-08/22225061631/ZD__8683-cr-450x672.jpg"
+},
+{
+  "id": "58",
+  "name": "Lace Mini Dresses",
+  "price": 9.91,
+  "image": "https://zandokh.com/image/catalog/products/2025-07/22225061418/IMG_6032.JPG"
+},
+{
+  "id": "59",
+  "name": "Regular Floral Mini Dresses",
+  "price": 13.75,
+  "image": "https://zandokh.com/image/cache/catalog/products/2025-07/22225051520/IMG_5749-cr-450x672.jpg"
+},
+{
+  "id": "60",
+  "name": "Off Shoulder Shirts",
+  "price": 11.61,
+  "image": "https://zandokh.com/image/catalog/products/2025-07/22225031401%20Replace/Untitled%20Session0886.jpg"
+}  
+]
+
